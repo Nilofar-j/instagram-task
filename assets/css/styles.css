@@ -1,0 +1,260 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+body {
+    width: 100%;
+    height: 100vh;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.my_instagram {
+    height: 100%;
+}
+
+.instagram_featues {
+    border-right: 1px solid #ccc;
+    height: 100vh;
+}
+
+.logo {
+    cursor: pointer;
+}
+
+.instagram_featues ul.list_feature li {
+    padding: 13px 0 13px 0;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    cursor: pointer;
+    transition: .2s;
+}
+
+.instagram_featues ul.list_feature li:hover {
+    background-color: #DCDCDC;
+}
+
+.stories {
+    height: 100px;
+    width: 100%;
+}
+
+.story {
+    width: 80px;
+    height: 80px;
+    border: 3px solid lightpink;
+    border-radius: 50%;
+    display: inline-block;
+    margin-right: 15px;
+    cursor: pointer;
+}
+
+.story img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.story span {
+    font-size: .8rem;
+    display: inline-block;
+    white-space: nowrap;
+    width: 80px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.full_screen,
+.full_screenComments {
+    position: fixed;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0.6);
+    transition: .2s;
+    visibility: hidden;
+    opacity: 0;
+}
+
+.full_screenComments {
+    background-color: rgba(0, 0, 0, 0.3) !important;
+}
+
+.full_screenComments .post_comments {
+    width: 70%;
+    height: 90vh;
+    background-color: white;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.full_screen .screen {
+    width: 40%;
+    height: 100%;
+    position: relative;
+    background-color: #DCDCDC;
+    border-radius: 4px;
+}
+
+.screen .time_line {
+    width: 100%;
+    height: 2px;
+    position: absolute;
+    top: 40px;
+    border-radius: 5px;
+    background-color: #333;
+}
+
+
+.screen .user_story {
+    width: 100%;
+    height: 100%;
+}
+
+@keyframes timeLine {
+    0% {
+        width: 0;
+    }
+
+    100% {
+        width: 100%;
+    }
+}
+
+/* my Profile */
+
+.my_account img.my_Profile,
+span.my_Profile img {
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+span.my_Profile img {
+    width: 30px !important;
+    height: 30px !important;
+}
+
+.my_account div {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+.my_account h6 {
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+.my_account span {
+    font-size: .9rem;
+    font-weight: 600;
+    color: black;
+}
+
+.my_account span.my_accountName {
+    margin-top: 10px;
+    font-size: .7rem;
+}
+
+
+/* user Posts */
+.posts {
+    height: 70vh;
+    overflow-y: auto;
+}
+
+.posts::-webkit-scrollbar {
+    display: none;
+}
+
+.user_posts {
+    border-bottom: 1px solid #ccc;
+}
+
+.user_posts .user_profile img.user_image {
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 50%;
+    border: 3px solid lightpink;
+    cursor: pointer;
+}
+
+.user_posts .user_profile span.user_Name {
+    font-size: .9rem;
+}
+
+.user_posts div.post_content {
+    width: 100%;
+    height: 400px;
+    margin-top: 15px;
+    overflow: hidden;
+}
+
+.user_posts div.post_content img.post {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.user_posts p.caption {
+    color: lightslategray;
+    font-size: .9rem;
+}
+
+.user_posts form input.addComment {
+    outline: none;
+}
+
+span.like,
+span.comment,
+span.send,
+span.save {
+    cursor: pointer;
+}
+
+/* comments */
+.full_screenComments button.close_btn {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    border: none;
+    color: #fff;
+    background-color: transparent;
+    font-size: 1.5rem;
+}
+
+.post_comments img.profile_comment {
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 50%;
+    border: 1px solid #333;
+    cursor: pointer;
+}
+
+.post_comments .comments .comment {
+    padding: 4px;
+    transition: .1s;
+    border-radius: 2px;
+}
+
+.post_comments .comments .comment:hover {
+    background-color: #eee;
+}
